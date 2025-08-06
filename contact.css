@@ -1,0 +1,42 @@
+body{
+    background-image: url(pen2.jpg);
+    background-repeat: no-repeat;
+    background-size: 1400px 650px;
+}
+form{
+    border: solid 1px white hidden;
+    width: 500px;
+    padding-left: 10px;
+    margin-left: 10px;
+}
+h1{
+    color: rgb(231, 231, 118);
+    font-size: 40px;
+    text-align: center;
+    font-weight: bold;
+}
+label{
+    color: gold;
+    font-size: 20px;
+    font-weight: bold;
+}
+input{
+    height: 26px;
+    width: 350px;
+    border-radius: 10px;
+}
+textarea{
+    width: 350px;
+}
+button{
+    height: 50px;
+    width: 150px;
+    background-color: red;
+    font-size: 22px;
+    color: azure;
+    font-weight: bold;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: aqua;
+}
